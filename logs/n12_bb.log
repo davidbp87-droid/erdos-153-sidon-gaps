@@ -1,0 +1,27 @@
+D=85 done nodes=10691719 cum=10691719 bestS=642 sec=10.2893
+D=86 done nodes=11045258 cum=21736977 bestS=642 sec=21.4904
+D=87 done nodes=12345077 cum=34082054 bestS=642 sec=33.1721
+D=88 done nodes=12672657 cum=46754711 bestS=642 sec=45.7686
+D=89 done nodes=13878363 cum=60633074 bestS=642 sec=59.1615
+D=90 done nodes=14049872 cum=74682946 bestS=642 sec=72.766
+D=91 done nodes=15181105 cum=89864051 bestS=642 sec=86.7782
+D=92 done nodes=15082409 cum=104946460 bestS=642 sec=101.097
+D=93 done nodes=15869678 cum=120816138 bestS=642 sec=115.989
+D=94 done nodes=15309808 cum=136125946 bestS=642 sec=130.968
+D=95 done nodes=15627999 cum=151753945 bestS=642 sec=145.163
+D=96 done nodes=14666412 cum=166420357 bestS=642 sec=158.36
+D=97 done nodes=14403382 cum=180823739 bestS=642 sec=171.199
+D=98 done nodes=13170126 cum=193993865 bestS=642 sec=182.301
+D=99 done nodes=12403546 cum=206397411 bestS=642 sec=192.461
+D=100 done nodes=10874336 cum=217271747 bestS=642 sec=200.572
+D=101 done nodes=9876452 cum=227148199 bestS=642 sec=207.459
+D=102 done nodes=8154860 cum=235303059 bestS=642 sec=212.88
+D=103 done nodes=6925940 cum=242228999 bestS=642 sec=217.292
+D=104 done nodes=5369494 cum=247598493 bestS=642 sec=220.279
+D=105 done nodes=4111591 cum=251710084 bestS=642 sec=222.475
+D=106 done nodes=2833447 cum=254543531 bestS=642 sec=223.792
+D=107 done nodes=1884769 cum=256428300 bestS=642 sec=224.674
+D=108 done nodes=985305 cum=257413605 bestS=642 sec=225.002
+D=109 done nodes=436961 cum=257850566 bestS=642 sec=225.166
+D=110 done nodes=86744 cum=257937310 bestS=642 sec=225.175
+DONE n=12 bestS=642 A= nodes=257937310 leaves=2749 pruned=167530939 sec=225.175

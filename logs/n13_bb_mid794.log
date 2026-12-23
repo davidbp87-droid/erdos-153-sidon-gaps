@@ -1,0 +1,12 @@
+D=123 done nodes=45679900 cum=45679900 bestS=794 sec=42.5002
+D=124 done nodes=36845303 cum=82525203 bestS=794 sec=74.4914
+D=125 done nodes=29888837 cum=112414040 bestS=794 sec=100.07
+D=126 done nodes=22430122 cum=134844162 bestS=794 sec=117.696
+D=127 done nodes=16868882 cum=151713044 bestS=794 sec=130.28
+D=128 done nodes=11471497 cum=163184541 bestS=794 sec=138.663
+D=129 done nodes=7612831 cum=170797372 bestS=794 sec=144.284
+D=130 done nodes=4386215 cum=175183587 bestS=794 sec=146.695
+D=131 done nodes=2127413 cum=177311000 bestS=794 sec=147.877
+D=132 done nodes=743120 cum=178054120 bestS=794 sec=148.17
+D=133 done nodes=141013 cum=178195133 bestS=794 sec=148.186
+DONE n=13 bestS=794 A= nodes=178195133 leaves=576 pruned=161353641 sec=148.186

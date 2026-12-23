@@ -1,0 +1,4 @@
+D=106 done nodes=100063237 cum=100063237 bestS=794 sec=153.374
+D=107 done nodes=107985075 cum=208048312 bestS=794 sec=311.887
+D=108 done nodes=108918589 cum=316966901 bestS=794 sec=479.579
+DONE n=13 bestS=794 A= nodes=316966901 leaves=1 pruned=185398674 sec=479.579
